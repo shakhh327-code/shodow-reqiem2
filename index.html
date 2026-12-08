@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#090b16">
+  <meta name="description" content="Shadow Requiem: Echoes of Astra — an original anime-inspired action RPG by SEPEHR KHORAMI, KOI.">
+  <title>SHADOW REQUIEM: ECHOES OF ASTRA</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <div id="game"></div>
+  <div id="vignette"></div>
+  <header id="hud">
+    <div class="brand"><span class="sigil">✦</span><div><b>SHADOW REQUIEM</b><small>ECHOES OF ASTRA</small></div></div>
+    <div class="stats">
+      <div class="stat"><label>VITALITY</label><div class="bar"><i id="hpbar"></i></div><small id="hptext">100 / 100</small></div>
+      <div class="stat"><label>ASTRAL ENERGY</label><div class="bar blue"><i id="mpbar"></i></div><small id="mptext">100 / 100</small></div>
+    </div>
+    <div class="level">LV <b id="level">01</b><small id="xp">0 / 100 XP</small></div>
+  </header>
+
+  <section id="quest" class="glass">
+    <small>ACTIVE MEMORY</small><b id="questTitle">A VOICE BENEATH THE ASH</b><p id="questDesc">Find the source of the whisper.</p>
+  </section>
+
+  <div id="interaction" class="hidden">TAP TO INTERACT</div>
+
+  <section id="intro" class="screen">
+    <div class="intro-backdrop"></div>
+    <div class="intro-content">
+      <div class="eyebrow">AN ORIGINAL ACTION RPG EXPERIENCE</div>
+      <h1>SHADOW<br><em>REQUIEM</em></h1>
+      <h2> ECHOES OF ASTRA </h2>
+      <p class="tagline">Some memories are not yours. Some sins are inherited.</p>
+      <div class="title-rule"></div>
+      <p class="credit">A STORY BY <strong>SEPEHR KHORAMI</strong><br><span>KNOWN AS KOI</span></p>
+      <button id="newGame" class="primary">BEGIN THE REQUIEM <span>↗</span></button>
+      <button id="continueGame" class="secondary">CONTINUE JOURNEY</button>
+      <small class="version">MOBILE-FIRST WEB BUILD · CHAPTER I: THE HOLLOW STAR</small>
+    </div>
+  </section>
+
+  <section id="dialogue" class="dialogue hidden">
+    <div class="speaker" id="speaker">LYRA</div>
+    <p id="persianLine" class="persian-line" dir="rtl"></p>
+    <p id="englishLine" class="english-line"></p>
+    <div class="dialogue-actions">
+      <button id="nextDialogue" class="primary">CONTINUE <span>→</span></button>
+      <button id="skipDialogue" class="secondary">SKIP</button>
+    </div>
+  </section>
+
+  <section id="chapterCard" class="chapter-card hidden">
+    <small>CHAPTER I</small><h2>THE HOLLOW STAR</h2><p>When the sky forgets your name, the shadows remember.</p>
+  </section>
+
+  <section id="pause" class="screen hidden">
+    <div class="pause-card glass">
+      <div class="eyebrow">THE WORLD IS HOLDING ITS BREATH</div>
+      <h2>PAUSED</h2>
+      <button id="resume" class="primary">RETURN TO ASTRA</button>
+      <button id="saveExit" class="secondary">SAVE & TITLE SCREEN</button>
+      <p class="tiny-credit">WRITTEN BY SEPEHR KHORAMI · KOI</p>
+    </div>
+  </section>
+
+  <div id="mobileControls" class="hidden">
+    <div id="joystick"><div id="stick"></div></div>
+    <div class="actions">
+      <button id="attack" class="action attack">⚔</button>
+      <button id="skill" class="action skill">✧</button>
+      <button id="dash" class="action dash">➤</button>
+      <button id="interact" class="action interact">E</button>
+    </div>
+  </div>
+  <button id="pauseBtn" class="pause-btn hidden">Ⅱ</button>
+  <div id="toast" class="toast hidden"></div>
+  <div id="bossHud" class="boss-hud hidden"><label>THE WARDEN OF ASH</label><div class="bar"><i id="bossbar"></i></div></div>
+  <footer id="footer" class="hidden"><span>WASD / JOYSTICK · SPACE / DASH · J / ATTACK · K / ASTRAL ART</span><span>SEPEHR KHORAMI — KOI</span></footer>
+  <script type="module" src="./src/game.js"></script>
+</body>
+</html>

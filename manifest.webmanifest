@@ -1,0 +1,10 @@
+{
+  "name": "Shadow Requiem: Echoes of Astra",
+  "short_name": "Shadow Requiem",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080a13",
+  "theme_color": "#090b16",
+  "orientation": "landscape",
+  "description": "An original action RPG story by SEPEHR KHORAMI — KOI."
+}
